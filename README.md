@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W210 · Part 1](previewimage.png)
 
+## History
+
+The four elliptical headlamps of the **W210** first appeared in concept form on a Mercedes-Benz coupé study shown at Geneva in 1993. Two years later the company put that face on its new E-Class saloon. The lamps varied in size, with the larger outer pair following the curve of the front wings.
+
+The first cars included the naturally aspirated E 220 Diesel and the V8-powered E 420. At Frankfurt in September 1995, AMG added the 347 PS E 50. A further change came under the bonnet in 1997 as Mercedes-Benz began replacing its petrol straight-sixes with the new M 112 V6 family.
+
+In 1998 the E 220 CDI brought common-rail diesel injection to the range. The following year a facelift introduced indicators in the exterior mirrors and a revised front end. The collection also includes long-chassis ambulances, whose specialist bodies retained the four headlamps of the saloon.
+
 ## Installation
 
 1. [Download 900000210.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W210-Part-1/raw/refs/heads/main/production/900000210.zip).
