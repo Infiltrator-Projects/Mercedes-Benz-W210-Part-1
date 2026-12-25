@@ -1,0 +1,2119 @@
+{
+  "id": "900000210",
+  "repo": "Mercedes-Benz-W210-Part-1",
+  "pack": "W210-Part-1",
+  "series": 210,
+  "brand": "MB",
+  "mark": "W210",
+  "title": "Mercedes-Benz W210 · Part 1",
+  "note": "Mercedes-Benz W210 · Part 1 covers 32 configurations with in-game availability spanning 1995–2002. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W210 · Part 1 covers 32 configurations with in-game availability spanning 1995–2002. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2",
+    "4"
+  ],
+  "gears": 4,
+  "rpm": 24,
+  "cylinders": 6,
+  "vehicles": {
+    "w210_e200": {
+      "name": "Mercedes-Benz E 200 (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 200 (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 205",
+        "$MOVEMENT_POWER_KW 100",
+        "$MOVEMENT_EMPTY_WEIGHT 1.400",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1995 2000",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 205,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        17.607,
+        45.509,
+        79.313,
+        117.627,
+        159.689,
+        205
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e200cdi_1998": {
+      "name": "Mercedes-Benz E 200 CDI (W210) [75 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 200 CDI (W210) [75 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 185",
+        "$MOVEMENT_POWER_KW 75",
+        "$MOVEMENT_EMPTY_WEIGHT 1.500",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1998 1999",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 185,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        15.889,
+        41.069,
+        71.575,
+        106.152,
+        144.11,
+        185
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e200cdi_1999": {
+      "name": "Mercedes-Benz E 200 CDI (W210) [85 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 200 CDI (W210) [85 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 199",
+        "$MOVEMENT_POWER_KW 85",
+        "$MOVEMENT_EMPTY_WEIGHT 1.520",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1999 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 199,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        17.092,
+        44.177,
+        76.991,
+        114.185,
+        155.015,
+        199
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e200kompressor": {
+      "name": "Mercedes-Benz E 200 Kompressor (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 200 Kompressor (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 222",
+        "$MOVEMENT_POWER_KW 120",
+        "$MOVEMENT_EMPTY_WEIGHT 1.460",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2000 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 222,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        19.067,
+        49.283,
+        85.89,
+        127.382,
+        172.932,
+        222
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e200k_police": {
+      "name": "Mercedes-Benz E 200 Kompressor (W210) - Police",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 200 Kompressor (W210) - Police\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 222",
+        "$MOVEMENT_POWER_KW 120",
+        "$MOVEMENT_EMPTY_WEIGHT 1.62",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2000 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$SIREN_POINT -0.46159 1.56618 -0.08392",
+        "$SIREN_POINT 0.46159 1.56618 -0.08392",
+        "$COUNTRY 39003",
+        "$SKILL_POLICECAR 1",
+        "$FAMILY 900000210/w210_e200kompressor"
+      ],
+      "count": 1,
+      "speed": 222,
+      "siren": true,
+      "paint": [
+        10
+      ],
+      "gears": [
+        19.067,
+        49.283,
+        85.89,
+        127.382,
+        172.932,
+        222
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.568,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e220cdi_1998": {
+      "name": "Mercedes-Benz E 220 CDI (W210) [92 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 220 CDI (W210) [92 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 92",
+        "$MOVEMENT_EMPTY_WEIGHT 1.510",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1998 1999",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        17.178,
+        44.399,
+        77.378,
+        114.759,
+        155.794,
+        200
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e220cdi_1999": {
+      "name": "Mercedes-Benz E 220 CDI (W210) [105 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 220 CDI (W210) [105 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 213",
+        "$MOVEMENT_POWER_KW 105",
+        "$MOVEMENT_EMPTY_WEIGHT 1.540",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1999 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 213,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        18.294,
+        47.285,
+        82.408,
+        122.218,
+        165.921,
+        213
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e220diesel": {
+      "name": "Mercedes-Benz E 220 Diesel (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 220 Diesel (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 180",
+        "$MOVEMENT_POWER_KW 70",
+        "$MOVEMENT_EMPTY_WEIGHT 1.450",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1995 1998",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 180,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        15.46,
+        39.959,
+        69.64,
+        103.283,
+        140.215,
+        180
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e230": {
+      "name": "Mercedes-Benz E 230 (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 230 (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 215",
+        "$MOVEMENT_POWER_KW 110",
+        "$MOVEMENT_EMPTY_WEIGHT 1.375",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1995 1997",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 215,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        18.466,
+        47.729,
+        83.182,
+        123.365,
+        167.479,
+        215
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e240_1997": {
+      "name": "Mercedes-Benz E 240 (W210) [1997-2000]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 240 (W210) [1997-2000]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 223",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 1.470",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1997 2000",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 223,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        19.153,
+        49.505,
+        86.277,
+        127.956,
+        173.711,
+        223
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e240_2000": {
+      "name": "Mercedes-Benz E 240 (W210) [2000-2002]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 240 (W210) [2000-2002]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 229",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 1.500",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2000 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 229,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        19.668,
+        50.837,
+        88.598,
+        131.399,
+        178.385,
+        229
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e270cdi": {
+      "name": "Mercedes-Benz E 270 CDI (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 270 CDI (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 1.600",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1999 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        19.325,
+        49.949,
+        87.051,
+        129.103,
+        175.269,
+        225
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e270cdi_police": {
+      "name": "Mercedes-Benz E 270 CDI (W210) - Police",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 270 CDI (W210) - Police\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 1.67",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1999 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$SIREN_POINT -0.46159 1.56618 -0.08392",
+        "$SIREN_POINT 0.46159 1.56618 -0.08392",
+        "$COUNTRY 39003",
+        "$SKILL_POLICECAR 1",
+        "$FAMILY 900000210/w210_e270cdi"
+      ],
+      "count": 1,
+      "speed": 225,
+      "siren": true,
+      "paint": [
+        10
+      ],
+      "gears": [
+        19.325,
+        49.949,
+        87.051,
+        129.103,
+        175.269,
+        225
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.568,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e280_1995": {
+      "name": "Mercedes-Benz E 280 (W210) [142 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 280 (W210) [142 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 142",
+        "$MOVEMENT_EMPTY_WEIGHT 1.500",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1995 1997",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        19.754,
+        51.059,
+        88.985,
+        131.972,
+        179.163,
+        230
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e280_1997": {
+      "name": "Mercedes-Benz E 280 (W210) [150 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 280 (W210) [150 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.510",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1997 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        19.754,
+        51.059,
+        88.985,
+        131.972,
+        179.163,
+        230
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e2804matic": {
+      "name": "Mercedes-Benz E 280 4MATIC (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 280 4MATIC (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 150",
+        "$MOVEMENT_EMPTY_WEIGHT 1.630",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1997 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        19.325,
+        49.949,
+        87.051,
+        129.103,
+        175.269,
+        225
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e290turbodiesel": {
+      "name": "Mercedes-Benz E 290 Turbodiesel (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 290 Turbodiesel (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 195",
+        "$MOVEMENT_POWER_KW 95",
+        "$MOVEMENT_EMPTY_WEIGHT 1.530",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1995 1999",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 195,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        16.748,
+        43.289,
+        75.444,
+        111.89,
+        151.899,
+        195
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e300diesel": {
+      "name": "Mercedes-Benz E 300 Diesel (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 300 Diesel (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 205",
+        "$MOVEMENT_POWER_KW 100",
+        "$MOVEMENT_EMPTY_WEIGHT 1.550",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1995 1997",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 205,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        17.607,
+        45.509,
+        79.313,
+        117.627,
+        159.689,
+        205
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e300turbodiesel": {
+      "name": "Mercedes-Benz E 300 Turbodiesel (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 300 Turbodiesel (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 220",
+        "$MOVEMENT_POWER_KW 130",
+        "$MOVEMENT_EMPTY_WEIGHT 1.600",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1997 1999",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 220,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        18.895,
+        48.839,
+        85.116,
+        126.234,
+        171.374,
+        220
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e320_1995": {
+      "name": "Mercedes-Benz E 320 (W210) [162 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 320 (W210) [162 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 235",
+        "$MOVEMENT_POWER_KW 162",
+        "$MOVEMENT_EMPTY_WEIGHT 1.530",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1995 1997",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 235,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        20.184,
+        52.169,
+        90.919,
+        134.841,
+        183.058,
+        235
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e320_1997": {
+      "name": "Mercedes-Benz E 320 (W210) [165 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 320 (W210) [165 kW]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 238",
+        "$MOVEMENT_POWER_KW 165",
+        "$MOVEMENT_EMPTY_WEIGHT 1.550",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1997 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 238,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        20.441,
+        52.835,
+        92.08,
+        136.563,
+        185.395,
+        238
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e3204matic": {
+      "name": "Mercedes-Benz E 320 4MATIC (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 320 4MATIC (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 235",
+        "$MOVEMENT_POWER_KW 165",
+        "$MOVEMENT_EMPTY_WEIGHT 1.650",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1997 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 235,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        20.184,
+        52.169,
+        90.919,
+        134.841,
+        183.058,
+        235
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e320cdi": {
+      "name": "Mercedes-Benz E 320 CDI (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 320 CDI (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 145",
+        "$MOVEMENT_EMPTY_WEIGHT 1.650",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1999 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        19.754,
+        51.059,
+        88.985,
+        131.972,
+        179.163,
+        230
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e36amg": {
+      "name": "Mercedes-Benz E 36 AMG (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 36 AMG (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 206",
+        "$MOVEMENT_EMPTY_WEIGHT 1.600",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1996 1997",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e420": {
+      "name": "Mercedes-Benz E 420 (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 420 (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 205",
+        "$MOVEMENT_EMPTY_WEIGHT 1.660",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1995 1997",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e430": {
+      "name": "Mercedes-Benz E 430 (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 430 (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 205",
+        "$MOVEMENT_EMPTY_WEIGHT 1.640",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1997 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e4304matic": {
+      "name": "Mercedes-Benz E 430 4MATIC (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 430 4MATIC (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 205",
+        "$MOVEMENT_EMPTY_WEIGHT 1.760",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1999 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e50amg": {
+      "name": "Mercedes-Benz E 50 AMG (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 50 AMG (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 255",
+        "$MOVEMENT_EMPTY_WEIGHT 1.710",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1996 1997",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "w210_e55amg": {
+      "name": "Mercedes-Benz E 55 AMG (W210)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 55 AMG (W210)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 250",
+        "$MOVEMENT_POWER_KW 260",
+        "$MOVEMENT_EMPTY_WEIGHT 1.710",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1997 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69997 2.28499",
+        "$LIGHT_FORWARD 0.62587 0.69997 2.28499",
+        "$LIGHT_BLINKER -0.78908 0.70097 2.20124",
+        "$LIGHT_BLINKER 0.78908 0.70097 2.20124",
+        "$LIGHT_BACKWARD -0.55793 0.68495 -2.32570",
+        "$LIGHT_BACKWARD 0.55793 0.68495 -2.32570",
+        "$LIGHT_BLINKER -0.74730 0.68495 -2.31001",
+        "$LIGHT_BLINKER 0.74730 0.68495 -2.31001",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 10,
+      "speed": 250,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gears": [
+        21.472,
+        55.499,
+        96.723,
+        143.448,
+        194.743,
+        250
+      ],
+      "dimensions": {
+        "length": 4.818,
+        "height": 1.476,
+        "axle_z": [
+          1.476,
+          -1.357
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7629,
+          0.7418
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "vf210_e220cdi_binz_ambulance": {
+      "name": "Mercedes-Benz E 220 CDI (VF210) - BINZ Ambulance",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 220 CDI (VF210) - BINZ Ambulance\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 165",
+        "$MOVEMENT_POWER_KW 105",
+        "$MOVEMENT_EMPTY_WEIGHT 2.02",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1999 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69900 2.59999",
+        "$LIGHT_FORWARD 0.62587 0.69900 2.59999",
+        "$LIGHT_BLINKER -0.78908 0.70000 2.51624",
+        "$LIGHT_BLINKER 0.78908 0.70000 2.51624",
+        "$LIGHT_BACKWARD -0.55793 0.68400 -2.64070",
+        "$LIGHT_BACKWARD 0.55793 0.68400 -2.64070",
+        "$LIGHT_BLINKER -0.74730 0.68400 -2.62501",
+        "$LIGHT_BLINKER 0.74730 0.68400 -2.62501",
+        "$SIREN_POINT -0.54323 2.01600 0.04181",
+        "$SIREN_POINT 0.54323 2.01600 0.04181",
+        "$SIREN_POINT 0.00000 2.01600 -2.33476",
+        "$COUNTRY 39003",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900000210/w210_e220cdi_1999"
+      ],
+      "count": 1,
+      "speed": 165,
+      "siren": true,
+      "paint": [
+        11
+      ],
+      "gears": [
+        14.172,
+        36.629,
+        63.837,
+        94.676,
+        128.53,
+        165
+      ],
+      "dimensions": {
+        "length": 5.448,
+        "height": 2.076,
+        "axle_z": [
+          1.791,
+          -1.672
+        ],
+        "wheel_radius": 0.333,
+        "track_half": [
+          0.7574,
+          0.7337
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "vf210_e290td_binz_ambulance": {
+      "name": "Mercedes-Benz E 290 Turbodiesel (VF210) - BINZ Ambulance",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 290 Turbodiesel (VF210) - BINZ Ambulance\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 95",
+        "$MOVEMENT_EMPTY_WEIGHT 1.99",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1996 1999",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69900 2.59999",
+        "$LIGHT_FORWARD 0.62587 0.69900 2.59999",
+        "$LIGHT_BLINKER -0.78908 0.70000 2.51624",
+        "$LIGHT_BLINKER 0.78908 0.70000 2.51624",
+        "$LIGHT_BACKWARD -0.55793 0.68400 -2.64070",
+        "$LIGHT_BACKWARD 0.55793 0.68400 -2.64070",
+        "$LIGHT_BLINKER -0.74730 0.68400 -2.62501",
+        "$LIGHT_BLINKER 0.74730 0.68400 -2.62501",
+        "$SIREN_POINT -0.54323 2.01600 0.04181",
+        "$SIREN_POINT 0.54323 2.01600 0.04181",
+        "$SIREN_POINT 0.00000 2.01600 -2.33476",
+        "$COUNTRY 39003",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900000210/w210_e290turbodiesel"
+      ],
+      "count": 1,
+      "speed": 160,
+      "siren": true,
+      "paint": [
+        11
+      ],
+      "gears": [
+        13.742,
+        35.519,
+        61.903,
+        91.807,
+        124.635,
+        160
+      ],
+      "dimensions": {
+        "length": 5.448,
+        "height": 2.076,
+        "axle_z": [
+          1.791,
+          -1.672
+        ],
+        "wheel_radius": 0.333,
+        "track_half": [
+          0.7574,
+          0.7337
+        ],
+        "tyre_width": 0.20155
+      }
+    },
+    "vf210_e290td_miesen_ambulance": {
+      "name": "Mercedes-Benz E 290 Turbodiesel (VF210) - Miesen Ambulance",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 290 Turbodiesel (VF210) - Miesen Ambulance\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 95",
+        "$MOVEMENT_EMPTY_WEIGHT 2.01",
+        "$RESOURCE_CAPACITY 1",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1996 1999",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.62587 0.69900 2.59999",
+        "$LIGHT_FORWARD 0.62587 0.69900 2.59999",
+        "$LIGHT_BLINKER -0.78908 0.70000 2.51624",
+        "$LIGHT_BLINKER 0.78908 0.70000 2.51624",
+        "$LIGHT_BACKWARD -0.55793 0.68400 -2.64070",
+        "$LIGHT_BACKWARD 0.55793 0.68400 -2.64070",
+        "$LIGHT_BLINKER -0.74730 0.68400 -2.62501",
+        "$LIGHT_BLINKER 0.74730 0.68400 -2.62501",
+        "$SIREN_POINT -0.54323 2.08200 0.04181",
+        "$SIREN_POINT 0.54323 2.08200 0.04181",
+        "$SIREN_POINT 0.00000 2.08200 -2.33476",
+        "$COUNTRY 39003",
+        "$SKILL_AMBULANCE 1",
+        "$FAMILY 900000210/w210_e290turbodiesel"
+      ],
+      "count": 1,
+      "speed": 160,
+      "siren": true,
+      "paint": [
+        11
+      ],
+      "gears": [
+        13.742,
+        35.519,
+        61.903,
+        91.807,
+        124.635,
+        160
+      ],
+      "dimensions": {
+        "length": 5.448,
+        "height": 2.142,
+        "axle_z": [
+          1.791,
+          -1.672
+        ],
+        "wheel_radius": 0.333,
+        "track_half": [
+          0.7574,
+          0.7337
+        ],
+        "tyre_width": 0.20155
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "234568",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "d5dddb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "21222b",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "8d2136",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "606579",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "eae8de",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "8695a1",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "7": {
+      "rgb": "405b59",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "8": {
+      "rgb": "95704c",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "9": {
+      "rgb": "354061",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "10": {
+      "rgb": "e7e8df",
+      "service": 1,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "11": {
+      "rgb": "f1e3be",
+      "service": 2,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
