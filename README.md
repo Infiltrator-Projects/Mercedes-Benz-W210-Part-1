@@ -14,8 +14,8 @@ In 1998 the E 220 CDI brought common-rail diesel injection to the range. The fol
 
 ## Installation
 
-1. [Download 900000210.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W210-Part-1/raw/refs/heads/main/production/900000210.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000210.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W210-Part-1/raw/refs/heads/main/production/900000210.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000210/workshopconfig.ini`.
 
 ## Vehicles
